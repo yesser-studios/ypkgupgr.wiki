@@ -1,6 +1,7 @@
 **Welcome to the YesserPackageUpdater wiki!**
 
-### [Installation](https://github.com/yesseruser/YesserPackageUpdater/wiki/Installation)
+To install, follow the steps listed here:
+[Installation](https://github.com/yesseruser/YesserPackageUpdater/wiki/Installation)
 
 ***
 
