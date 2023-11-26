@@ -22,8 +22,8 @@ This does not apply to MacOS/Linux/Unix.
 
 ## Options
 - `-?` or `--help`
-> Shows a list of all possible options. This does not update packages.
+  - Shows a list of all possible options. This does not update packages.
 - `--clear-log`
-> Clears the log file before updating packages.
+  - Clears the log file before updating packages.
 - `--log-debug`
-> Logs debug information.
+  - Logs debug information.
