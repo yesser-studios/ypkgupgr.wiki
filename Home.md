@@ -5,7 +5,5 @@ To install, follow the steps listed here:
 
 ***
 
-To run the package, run:
-```
-yesserpackageupdater
-```
+To run the package, follow this:
+[Running the package](https://github.com/yesseruser/yesserpackageupdater/wiki/Running-the-package)
