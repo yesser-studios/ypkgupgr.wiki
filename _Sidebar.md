@@ -1,0 +1,1 @@
+[Security policy](https://github.com/yesseruser/yesserpackageupdater/security/policy)
