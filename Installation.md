@@ -13,15 +13,15 @@ python3 -m ensurepip
 ### On Windows:
 Run this in a command prompt:
 ```
-pip install yesserpackageupdater
+pip install ypkgupgr
 ```
 ### On Linux/Mac/Unix
 ```
-pip3 install yesserpackageupdater
+pip3 install ypkgupgr
 ```
 
 # To run
 To run the package, run (on any OS):
 ```
-yesserpackageupdater
+ypkgupgr
 ```
