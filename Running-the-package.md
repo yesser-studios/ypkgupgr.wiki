@@ -22,7 +22,7 @@ This does not apply to MacOS/Linux/Unix.
 
 ## Options
 - `-?` or `--help`
-  - Shows a list of all possible options. Overrides all other options and does not clear packages.
+  - Shows a list of all possible options. Overrides all other options except `--clear-log` and `--log-debug` and does not clear packages.
 - `--clear-log`
   - Clears the log file before updating packages.
 - `--log-debug`
@@ -34,4 +34,4 @@ This does not apply to MacOS/Linux/Unix.
 - `--unignore-all`
   - Clears the ignore list. Does not update packages.
 
-Note: `--ignore` and `--unignore` will clear the packages o
+Note: `--ignore` and `--unignore` will add/remove all options into/from the ignored file, but adding a valid option will still call it.
