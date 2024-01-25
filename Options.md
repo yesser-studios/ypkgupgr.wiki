@@ -1,4 +1,5 @@
-## Options
+Here's a list of all options:
+
 - `-?` or `--help`
   - Shows a list of all possible options. Overrides all other options except `--clear-log` and `--log-debug` and does not clear packages.
 - `--clear-log`
