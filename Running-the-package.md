@@ -16,8 +16,8 @@ on MacOS/Linux/Unix.
 
 On Windows, if you want the package to update itself, you need to run the module:
 ```
-
-See commands [here](https://github.com/Yesser-Studios/ypkgupgr/wiki/Options-&-Commands).
 python -m ypkgupgr
 ```
 This does not apply to MacOS/Linux/Unix.
+
+See commands [here](https://github.com/Yesser-Studios/ypkgupgr/wiki/Options-&-Commands).
